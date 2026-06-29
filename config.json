@@ -1,0 +1,7 @@
+{
+    "filename": "Steve_Jobs.txt",
+    "target_language": "en",
+    "module": "deeptr_mod",
+    "output_target": "file",
+    "sentences_to_read": 4
+}
